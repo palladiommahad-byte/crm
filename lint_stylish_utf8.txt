@@ -1,0 +1,48 @@
+﻿
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\badge.tsx
+  29:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\button.tsx
+  47:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\form.tsx
+  129:10  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\navigation-menu.tsx
+  111:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\sidebar.tsx
+  636:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\sonner.tsx
+  27:19  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\components\ui\toggle.tsx
+  37:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\contexts\AuthContext.tsx
+  175:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\contexts\DataContext.tsx
+   69:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  391:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\contexts\LanguageContext.tsx
+  207:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\contexts\SettingsContext.tsx
+  102:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\pages\DashboardPage.tsx
+  380:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\pages\InvoicingPage.tsx
+  163:9   warning  The 'findClientOrSupplier' function makes the dependencies of useMemo Hook (at line 183) change on every render. To fix this, wrap the definition of 'findClientOrSupplier' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  372:55  error    Unexpected any. Specify a different type                                                                                                                                                                   @typescript-eslint/no-explicit-any
+  790:70  error    Unexpected any. Specify a different type                                                                                                                                                                   @typescript-eslint/no-explicit-any
+
+C:\Users\HP\Downloads\atlas-business-suite-main\atlas-business-suite-main\src\pages\SalesPage.tsx
+  690:70  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+Γ£û 17 problems (4 errors, 13 warnings)
+
